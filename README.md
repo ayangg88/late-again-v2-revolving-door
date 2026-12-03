@@ -17,6 +17,15 @@ holding the narrator hostage until security talked it down — beat the live
 v1 entry 2-0 under the actual judge model (GLM) in both orders, and beat
 the runner-up 2-0 under GLM as well.
 
+## Why this line
+
+The blind gate was unanimous under the actual judge model: GLM picked D3
+2-0 over the live v1 (margins 3 and 3) and 2-0 over runner-up L1 (margins
+2 and 3), in both presentation orders. Nemotron split 1-1 on both
+matchups, so the GLM verdict — not the Nemotron deadlock — is what
+decides it. At 118 bytes, one line, the premise stays unique in the
+field: a revolving door as hostage-taker, security as negotiator.
+
 Run it:
 
 ```sh

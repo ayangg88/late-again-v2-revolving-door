@@ -7,6 +7,13 @@ live v1 (funeral procession for a traffic light) 2-0 under the actual judge
 model (GLM) in both orders, and beat the runner-up L1 (raccoon auditing the
 trash) 2-0 under GLM as well. Straight-face premise the field is unlikely
 to use: a door as hostage-taker, security as negotiator.
+
+Gate record (blind pairwise, both orders, margins in parentheses): D3
+beat the live v1 (funeral procession for a traffic light) under GLM 2-0
+(margins 3,3) and beat runner-up L1 (raccoon auditing the trash) under
+GLM 2-0 (margins 2,3). Nemotron split 1-1 on both matchups (3,3 vs v1;
+2,3 vs L1), so GLM — the actual judge model — was unanimous for D3 in
+every comparison while Nemotron deadlocked. Entry is 118 bytes, one line.
 """
 import os
 
